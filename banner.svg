@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6323A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E6323A" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#E6323A" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="crimsonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <clipPath id="hudClip">
+      <polygon points="24,4 896,4 896,216 876,236 4,236 4,24" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+    .title { font-family: 'Segoe UI', 'Inter', system-ui, sans-serif; font-weight: 800; letter-spacing: 5px; }
+
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(260px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes glitchShift {
+      0%, 92%, 100% { transform: translate(0, 0); opacity: 0; }
+      93% { transform: translate(-3px, 1px); opacity: 0.75; }
+      95% { transform: translate(3px, -1px); opacity: 0.55; }
+      97% { transform: translate(-2px, 0); opacity: 0.7; }
+    }
+
+    /* Optical Ring -&gt; Flip -&gt; Heart -&gt; Flip -&gt; Optical Ring (7s loop) */
+    @keyframes ringFlip {
+      0%, 54% { transform: scaleX(1); opacity: 1; }
+      58%, 86% { transform: scaleX(0); opacity: 0; }
+      90%, 100% { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes heartFlip {
+      0%, 58% { transform: scaleX(0); opacity: 0; }
+      62% { transform: scaleX(1); opacity: 1; }
+      70% { transform: scale(1.07); opacity: 1; }
+      76%, 82% { transform: scale(1); opacity: 1; }
+      86%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+
+    .scanline { animation: scanMove 4.5s linear infinite; }
+    .blink { animation: pulse 1.8s ease-in-out infinite; }
+    .glitch-layer { animation: glitchShift 5s infinite; }
+    .ring-anim { animation: ringFlip 7s ease-in-out infinite; }
+    .heart-anim { animation: heartFlip 7s ease-in-out infinite; }
+  </style>
+
+  
+  <g clip-path="url(#hudClip)">
+    
+    <rect width="900" height="240" fill="#09090B" />
+
+    
+    <rect class="scanline" x="0" y="0" width="900" height="36" fill="url(#scanGrad)" />
+
+    
+    <rect x="0" y="0" width="900" height="36" fill="#16161A" fill-opacity="0.9" />
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#27272A" stroke-width="1" />
+
+    
+    <circle class="blink" cx="30" cy="18" r="4" fill="#E6323A" />
+    <text x="44" y="22" fill="#F4F4F6" font-size="11" class="mono" letter-spacing="1.5">SYS.ONLINE // THEHOST_OS</text>
+
+    
+    <text x="875" y="22" text-anchor="end" fill="#9CA3AF" font-size="11" class="mono" letter-spacing="1.5">
+      <tspan fill="#E6323A">[</tspan>CYBERSYN<tspan fill="#E6323A">]</tspan>
+      <tspan fill="#52525B"> :: </tspan>
+      <tspan fill="#E6323A">[</tspan>BLEAKWORKS<tspan fill="#E6323A">]</tspan>
+      <tspan fill="#52525B"> :: </tspan>
+      <tspan fill="#E6323A">[</tspan>VOIDHUB<tspan fill="#E6323A">]</tspan>
+    </text>
+
+    
+    <rect x="28" y="64" width="4" height="106" fill="#E6323A" />
+
+    
+    <text x="48" y="108" fill="#E6323A" font-size="38" class="title glitch-layer">THEREALLONELEE</text>
+    <text x="48" y="108" fill="#F4F4F6" font-size="38" class="title">THEREALLONELEE</text>
+
+    
+    <text x="50" y="136" fill="#9CA3AF" font-size="13" class="mono" letter-spacing="2">
+      DEV <tspan fill="#E6323A">//</tspan> 3D ARTIST <tspan fill="#E6323A">//</tspan> CREATOR <tspan fill="#E6323A">//</tspan> MANAGER
+    </text>
+
+    
+    <text x="50" y="164" fill="#71717A" font-size="11" class="mono" letter-spacing="1">
+      &gt; STACK: PYTHON / GODOT 4 / BLENDER / LUA / TS
+    </text>
+
+    
+    <g transform="translate(765, 120)">
+      
+      <circle cx="0" cy="0" r="58" fill="#111115" stroke="#222228" stroke-width="1.5" />
+
+      
+      <g class="ring-anim" filter="url(#crimsonGlow)">
+        <circle cx="0" cy="0" r="35" fill="none" stroke="#E6323A" stroke-width="6.5" />
+      </g>
+
+      
+      <g class="heart-anim" filter="url(#crimsonGlow)">
+        <path d="M 0,32 C -4,28 -36,5 -36,-13 C -36,-27 -25,-36 -13,-36 C -5,-36 0,-30 0,-22 C 0,-30 5,-36 13,-36 C 25,-36 36,-27 36,-13 C 36,5 4,28 0,32 Z" fill="none" stroke="#E6323A" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+
+    
+    <line x1="28" y1="204" x2="872" y2="204" stroke="#27272A" stroke-width="1" />
+    <text x="28" y="222" fill="#71717A" font-size="10" class="mono" letter-spacing="1.5">YT: @TheRealLoneLee // TWITCH: @ThaRealLoneLee</text>
+    <text x="872" y="222" text-anchor="end" fill="#4ADE80" font-size="10" class="mono" letter-spacing="1.5">SIGNAL: LOCKED TF IN</text>
+  </g>
+
+  
+  <polygon points="24,4 896,4 896,216 876,236 4,236 4,24" fill="none" stroke="#27272A" stroke-width="1.5" />
+  
+  <polyline points="4,42 4,24 24,4 46,4" fill="none" stroke="#E6323A" stroke-width="2.5" />
+  <polyline points="896,198 896,216 876,236 854,236" fill="none" stroke="#E6323A" stroke-width="2.5" />
+</svg>
