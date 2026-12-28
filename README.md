@@ -1,43 +1,57 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=250&color=FF006D&multiline=true&width=1000&height=250&lines=PS+C%3A%5CGithub%5CTheRealLoneLee%5CREADME%3E+luvit+.%2Freadme.lua;%7C+%5BINFO%5D++++%7C+TheRealLoneLee+v22.07.22;%7C+%5BINFO%5D++++%7C+Authenticated+as+TheRealLonelee;%7C+%5BINFO%5D++++%7C+Launching+shard+0+(1+out+of+1)..;%7C+%5BINFO%5D++++%7C+Shard+0+%3A+Received;%7C+%5BINFO%5D++++%7C+Shard+0+%3A+Received+READY" alt="Typing SVG" /></a>
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&duration=2500&pause=1500&color=FF006D&center=true&multiline=true&width=500&lines=%5C%5C+ENTRY+ACCEPTED+%2F%2F" alt="Typing SVG" /></a>
+  <img src="./banner.svg" alt="TheRealLoneLee HUD Banner" width="100%" />
 </p>
-## About me! 🖤
 
-Hey im Lee! A self taught Developer, Music Producer, 3d artist, 2d artist and the list goes on! I have strong passion for anything in regards to creative outlets and am constantly seeking new things to learn!
+---
 
-Currently im working on a couple things, primarily learning Lua and Moonscript, aswell as Indie game development via Love2D and Godot! But the main things im working on currently include:
+## // About Me
 
-- Vtuber Boxing! (Exactly what it sounds like)
-- My own Pixel art 2d Indie game using Lua and Love2D
-- A couple small scripts and mods for popular games such as Baldurs Gate 3 and FiveM (GtaRP)
-- My own MachineLearning AI assistant tool for EveOnline
+Hey, I'm **Lee** (aka **TheRealLoneLee** / **THEHOST**). Self-taught developer, 3D hard-surface artist, music producer, and cybernetically enhanced VTuber. I work across software engineering, game development, local AI systems, and creative direction.
 
-When im not coding or working on various other Projects like Music or GameDev, im usually playing video games, or streaming live on Twitch (OR BOTH!), im an inspiring content creator in the making. Over the course of 2023 i have been consistently uploading content to YouTube, going live on Twitch, and networking like crazy in my spare time xD 
+### Core Capabilities
+- **Software & Web Engineering:** Building CLI utilities, backend services, and full-stack web infrastructure using Python, TypeScript, and Cloudflare.
+- **Local AI & Automation:** Designing and deploying autonomous local AI agents, custom voice/memory pipelines, and automated game bots.
+- **Game Development & Modding:** Prototyping 3D games and procedural systems in Godot 4, alongside custom Lua/Qbox server scripting for FiveM and modded Minecraft infrastructure.
+- **3D Art & Cinematics:** Hard-surface modeling, brutalist sci-fi environments, procedural shaders, and animated renders in Blender, paired with custom audio and music production in Ableton Live.
+- **Content Creation & Operations:** Streamer, Co-Founder, and **Business Manager** for **The VoidHub** creator collective, handling brand partnerships, event logistics, and community operations alongside Twitch and YouTube content.
 
-## My skills! 📋
-<p align = center>
+---
+
+## // Tech & Creative Stack
+
+<p align="center">
   <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=lua,ableton,discord,sqlite,html,css,js,astro,aws,cloudflare,py,flask,gcp,github,godot,unity,unreal,vscode,nodejs,tensorflow,pr,ps,linux,bots,blender,azure&perline=7" />
+    <img src="https://skillicons.dev/icons?i=py,lua,ts,js,html,css,godot,blender,ableton,fastapi,nodejs,astro,sqlite,cloudflare,discord,github,vscode,linux&perline=9" alt="Tech Stack" />
   </a>
 </p>
 
-## &#x1f4c8; GitHub Stats
+---
 
-<table>
+## // GitHub Telemetry
+
+<table align="center">
   <tr>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thereallonelee&theme=2077"  display=block width=100%></td>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=thereallonelee&theme=2077"
-  display=block width=100%></td>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheRealLoneLee&theme=2077"  display=block width=100%></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheRealLoneLee&theme=github_dark" width="100%" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheRealLoneLee&theme=github_dark" width="100%" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheRealLoneLee&theme=github_dark" width="100%" /></td>
   </tr>
 </table>
 
+---
 
-## Social Media 🧑‍💻
-#### Contact me via Discord (prefered)
-- [Discord @TheRealLoneLee](discordapp.com/users/434500063989989376)
-- [My Discord Server](https://discord.gg/qea7NTugyr)
-- [Twitch](https://www.twitch.tv/thareallonelee)
-- [Youtube](https://www.youtube.com/c/TheRealLonelee)
+## // Uplinks
 
+<p align="center">
+  <a href="https://discord.gg/TheVoidHub">
+    <img src="https://img.shields.io/badge/THE_VOIDHUB-DISCORD-09090B?style=for-the-badge&logo=discord&logoColor=F4F4F6&labelColor=E6323A" alt="The VoidHub Discord" />
+  </a>
+  <a href="https://discordapp.com/users/434500063989989376">
+    <img src="https://img.shields.io/badge/DM-@TheRealLoneLee-09090B?style=for-the-badge&logo=discord&logoColor=F4F4F6&labelColor=16161A" alt="Discord Profile" />
+  </a>
+  <a href="https://www.twitch.tv/ThaRealLoneLee">
+    <img src="https://img.shields.io/badge/TWITCH-@ThaRealLoneLee-09090B?style=for-the-badge&logo=twitch&logoColor=F4F4F6&labelColor=E6323A" alt="Twitch" />
+  </a>
+  <a href="https://www.youtube.com/@thereallonelee">
+    <img src="https://img.shields.io/badge/YOUTUBE-@thereallonelee-09090B?style=for-the-badge&logo=youtube&logoColor=F4F4F6&labelColor=E6323A" alt="YouTube" />
+  </a>
+</p>
